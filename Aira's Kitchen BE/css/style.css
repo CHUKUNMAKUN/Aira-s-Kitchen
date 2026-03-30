@@ -1,0 +1,196 @@
+/* Basic typography */
+@font-face {
+    font-family: 'Adevarcase';
+    src: local('Adevarcase'), serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Adevarcase', serif;
+    background-color: #0a0a0a;
+    color: #f5f0e8;
+    /* Added a repeating pattern manually using simple text representation or gradient */
+    /* Student level pattern - keeping it very basic */
+    background-image: repeating-linear-gradient(45deg, rgba(212, 160, 23, 0.02) 0px, rgba(212, 160, 23, 0.02) 2px, transparent 2px, transparent 10px);
+}
+
+h1, h2, h3, h4, a {
+    color: #d4a017;
+    text-decoration: none;
+}
+
+h2 {
+    color: #c9923f;
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+/* Navbar */
+#navbar {
+    background-color: #0a0a0a;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+    border-bottom: 1px solid #d4a017;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+#logo {
+    margin: 0;
+    font-size: 1.8em;
+}
+
+#nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+#nav-links li {
+    margin-left: 20px;
+}
+
+#nav-links a:hover {
+    color: #c9923f;
+}
+
+/* Header */
+#home {
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.header-box h1 {
+    font-size: 4em;
+    margin: 0;
+}
+
+.header-box p {
+    font-size: 1.5em;
+    color: #c9923f;
+}
+
+/* Buttons */
+.button {
+    background-color: #d4a017;
+    color: #0a0a0a;
+    border: 1px solid #d4a017;
+    padding: 10px 20px;
+    font-size: 1.2em;
+    cursor: pointer;
+}
+
+.button:hover {
+    color: #d4a017;
+    background-color: transparent;
+    box-shadow: 0px 0px 10px rgba(212, 160, 23, 0.3);
+}
+
+/* Section sizing */
+section {
+    padding: 60px 20px;
+}
+
+/* Menu */
+.menu-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.menu-category {
+    width: 45%; /* Two side-by-side using flex basic */
+    margin-bottom: 40px;
+}
+
+.card {
+    background-color: #1a1a1a;
+    border: 1px solid #d4a017;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+.card h4 {
+    margin: 0 0 5px 0;
+    font-size: 1.2em;
+}
+
+.card p {
+    margin: 0;
+    font-size: 0.9em;
+    color: #c9923f;
+}
+
+/* Form */
+.form-container {
+    background-color: #1a1a1a;
+    border: 1px solid #d4a017;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 30px;
+}
+
+form div {
+    margin-bottom: 15px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    background-color: #0a0a0a;
+    color: #f5f0e8;
+    border: 1px solid #d4a017;
+    font-family: 'Adevarcase', serif;
+    box-sizing: border-box;
+}
+
+/* Footer */
+footer {
+    background-color: #1a1a1a;
+    text-align: center;
+    padding: 30px 20px;
+    border-top: 1px solid #d4a017;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+/* Mobile Responsive */
+@media screen and (max-width: 768px) {
+    #navbar {
+        flex-direction: column;
+        padding: 15px;
+    }
+    
+    #nav-links {
+        margin-top: 10px;
+    }
+    
+    #nav-links li {
+        margin: 0 10px;
+    }
+
+    .menu-category {
+        width: 100%;
+    }
+}

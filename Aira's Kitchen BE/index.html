@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aira's Kitchen | Authentic Indian Cuisine</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Using Adevarcase fallback as requested -->
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <h1 id="logo">Aira's Kitchen</h1>
+        <ul id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#reserve">Book a Table</a></li>
+        </ul>
+    </nav>
+
+    <!-- Header / Hero Section -->
+    <header id="home">
+        <div class="header-box">
+            <h1>Aira's Kitchen</h1>
+            <p>Authentic Flavours. Reserved Just For You.</p>
+            <br>
+            <a href="#reserve" class="button">Book a Table</a>
+        </div>
+    </header>
+
+    <!-- Menu Section -->
+    <section id="menu">
+        <h2>Our Menu</h2>
+        
+        <div class="menu-container">
+            <!-- Starters -->
+            <div class="menu-category">
+                <h3>🥗 Starters</h3>
+                <div class="card">
+                    <h4>Veg Samosa - ₹60</h4>
+                    <p>crispy pastry filled with spiced potatoes</p>
+                </div>
+                <div class="card">
+                    <h4>Paneer Tikka - ₹180</h4>
+                    <p>smoky grilled cottage cheese with mint chutney</p>
+                </div>
+                <div class="card">
+                    <h4>Veg Seekh Kebab - ₹160</h4>
+                    <p>spiced mixed vegetable kebab off the tawa</p>
+                </div>
+                <div class="card">
+                    <h4>Chicken Tikka - ₹200</h4>
+                    <p>tender chicken marinated in tandoori spices</p>
+                </div>
+                <div class="card">
+                    <h4>Mutton Shammi Kebab - ₹220</h4>
+                    <p>soft minced mutton patties with coriander</p>
+                </div>
+                <div class="card">
+                    <h4>Prawn Koliwada - ₹240</h4>
+                    <p>crispy fried prawns in coastal spice batter</p>
+                </div>
+            </div>
+
+            <!-- Veg Mains -->
+            <div class="menu-category">
+                <h3>🍛 Veg Mains</h3>
+                <div class="card">
+                    <h4>Dal Makhani - ₹220</h4>
+                    <p>slow-cooked black lentils in buttery tomato gravy</p>
+                </div>
+                <div class="card">
+                    <h4>Palak Paneer - ₹240</h4>
+                    <p>cottage cheese in smooth spiced spinach gravy</p>
+                </div>
+                <div class="card">
+                    <h4>Paneer Butter Masala - ₹260</h4>
+                    <p>rich creamy tomato curry with soft paneer</p>
+                </div>
+                <div class="card">
+                    <h4>Veg Biryani - ₹200</h4>
+                    <p>fragrant basmati rice with seasonal vegetables</p>
+                </div>
+            </div>
+
+            <!-- Non Veg Mains -->
+            <div class="menu-category">
+                <h3>🍖 Non Veg Mains</h3>
+                <div class="card">
+                    <h4>Butter Chicken - ₹280</h4>
+                    <p>classic creamy tomato chicken curry</p>
+                </div>
+                <div class="card">
+                    <h4>Chicken Biryani - ₹260</h4>
+                    <p>slow-cooked spiced rice with tender chicken</p>
+                </div>
+                <div class="card">
+                    <h4>Mutton Rogan Josh - ₹320</h4>
+                    <p>slow-braised mutton in Kashmiri spices</p>
+                </div>
+                <div class="card">
+                    <h4>Mutton Biryani - ₹300</h4>
+                    <p>rich aromatic basmati with slow-cooked mutton</p>
+                </div>
+                <div class="card">
+                    <h4>Goan Fish Curry - ₹280</h4>
+                    <p>tangy coconut-based coastal fish curry</p>
+                </div>
+                <div class="card">
+                    <h4>Prawn Masala - ₹300</h4>
+                    <p>juicy prawns in thick onion tomato gravy</p>
+                </div>
+                <div class="card">
+                    <h4>Egg Curry - ₹180</h4>
+                    <p>boiled eggs in spiced homestyle gravy</p>
+                </div>
+            </div>
+
+            <!-- Desserts -->
+            <div class="menu-category">
+                <h3>🍮 Desserts</h3>
+                <div class="card">
+                    <h4>Gulab Jamun - ₹80</h4>
+                    <p>soft milk dumplings soaked in rose syrup</p>
+                </div>
+                <div class="card">
+                    <h4>Kheer - ₹90</h4>
+                    <p>creamy slow-cooked rice pudding with cardamom</p>
+                </div>
+                <div class="card">
+                    <h4>Rasmalai - ₹100</h4>
+                    <p>soft cottage cheese patties in chilled saffron milk</p>
+                </div>
+                <div class="card">
+                    <h4>Kulfi Falooda - ₹120</h4>
+                    <p>traditional Indian ice cream with vermicelli</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Table Booking Form -->
+    <section id="reserve">
+        <h2>Reserve Your Table</h2>
+        
+        <div class="form-container">
+            <form id="bookingForm">
+                <div>
+                    <label>Full Name:</label><br>
+                    <input type="text" id="name" required>
+                </div>
+                
+                <div>
+                    <label>Phone Number:</label><br>
+                    <input type="text" id="phone" required>
+                </div>
+
+                <div>
+                    <label>Email Address:</label><br>
+                    <input type="email" id="email" required>
+                </div>
+
+                <div>
+                    <label>Date:</label><br>
+                    <input type="date" id="date" required>
+                </div>
+
+                <div>
+                    <label>Time:</label><br>
+                    <input type="time" id="time" required>
+                </div>
+
+                <div>
+                    <label>Number of Guests:</label><br>
+                    <select id="guests" required>
+                        <option value="">Select Guests</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                        <option value="6">6</option>
+                        <option value="7">7</option>
+                        <option value="8">8</option>
+                        <option value="9">9</option>
+                        <option value="10">10</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>Table Number:</label><br>
+                    <select id="tableNumber" required>
+                        <option value="">Select Table</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                        <option value="6">6</option>
+                        <option value="7">7</option>
+                        <option value="8">8</option>
+                        <option value="9">9</option>
+                        <option value="10">10</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>Special Requests:</label><br>
+                    <textarea id="requests" rows="4"></textarea>
+                </div>
+
+                <div style="text-align: center; margin-top: 20px;">
+                    <button type="submit" class="button">Confirm Booking</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h3>Aira's Kitchen</h3>
+        <p>Gilderlane Municipal School Building, Belasis Bridge, Opposite Mumbai Central Railway Station, Mumbai — 400008, Maharashtra</p>
+        <p>Phone: +91 7977242502</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
